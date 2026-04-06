@@ -1,0 +1,43 @@
+PALETA DE COLORES OFICIAL
+🔹 Base
+
+Primario (Main)
+#7C3AED
+
+Secundario
+#22D3EE
+
+🔹 Fondos
+
+Fondo Principal
+#020617
+
+Fondo Secundario
+#0F172A
+
+🔹 Tipografía
+
+Texto Principal
+#E2E8F0
+
+Texto Secundario
+#64748B
+
+🔹 Estados
+
+Éxito (Success)
+#10B981
+
+Error (Danger)
+#F43F5E
+
+🔹 Extras (Recomendado para UI pro)
+
+Bordes / Divisiones
+#1E293B
+
+Hover / Interacciones
+#8B5CF6
+
+Gradiente sugerido (branding)
+#7C3AED → #22D3EE
